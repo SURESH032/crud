@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Record Keeper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Student Record Keeper</h1>
+
+    <form id="studentForm">
+      <input type="text" id="regno" placeholder="Register Number" required>
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="dept" placeholder="Department" required>
+      <input type="text" id="branch" placeholder="Branch" required>
+      <input type="text" id="college" placeholder="College Name" required>
+      <button type="submit">Add Student</button>
+    </form>
+
+    <table id="studentTable">
+      <thead>
+        <tr>
+          <th>Reg. No</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Branch</th>
+          <th>College</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data will be added dynamically here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
